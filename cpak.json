@@ -4,7 +4,7 @@
   "name": "Xournal++",
   "description": "Take handwritten notes and annotate PDF documents.",
   "version": "1.3.3",
-  "image": "ghcr.io/containerpak/xournalpp@sha256:758a7fc6960d55cf967726545c2ad6f5c319e8d4751ced0a7235a7596c60a465",
+  "image": "ghcr.io/containerpak/xournalpp@sha256:c493feacbeebc6980b5867152d19cbedcf95df12eac69883d87bee9413c3913b",
   "binaries": [
     "/usr/bin/xournalpp"
   ],
